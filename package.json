@@ -1,0 +1,17 @@
+{
+  "name": "reruno-e2e-test",
+  "version": "1.0.0",
+  "private": true,
+ "scripts": {
+  "test": "jest --ci --runInBand --reporters=default --reporters=jest-junit",
+  "test:ci": "npm test"
+},
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-junit": "^16.0.0"
+  },
+  "jest-junit": {
+    "outputDirectory": "reports",
+    "outputName": "junit.xml"
+  }
+}
